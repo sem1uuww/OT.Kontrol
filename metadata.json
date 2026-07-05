@@ -1,0 +1,6 @@
+{
+  "name": "ОТ.Контроль",
+  "description": "Система управления охраной труда · ПП РФ №2464",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
